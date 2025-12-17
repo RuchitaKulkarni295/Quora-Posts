@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all posts</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+    <!-- It is our main template file it will display all posts-->
+     <h1>Quora Posts</h1>
+     <!-- this will print whole data in browser page not in console we will use ejs tags to evaluate the data and display in browser-->
+     <%for(post of posts){%>
+        <div class="post">
+            <h3 class="class">@<%=post.username%></h3>
+            <h4 class="mess"><%=post.content%></h4>
+            
+            <!-- to display the post we have to insert post.id -->
+            <a href="http://localhost:8080/posts/<%=post.id%>"><p>see in detail</p></a>
+            <!-- <br> -->
+            <a href="http://localhost:8080/posts/<%=post.id%>/edit"><p1>Edit</p1></a>
+            <!-- adding a delete button to delete posts -->
+            <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+            <button>Delete</button>
+            </form>
+        </div>
+        <%}%>
+
+        <br>
+        <!-- to create new post we will create button which will render form for entering details  -->
+        <a href="http://localhost:8080/posts/new"><button id="b">Create new post</button></a>
+</body>
+</html>

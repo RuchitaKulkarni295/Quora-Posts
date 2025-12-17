@@ -1,0 +1,38 @@
+body{
+    background-color:snow;
+}
+h1{
+    color:maroon;
+    
+}
+.post{
+    background-color:bisque;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  background: 2px 2px 2px 2px;
+}
+.user{
+    font-style: italic;
+}
+button{
+    background-color:coral;
+    border:2px solid black;
+    height:30px;
+    border-radius:5px;
+    padding:10px 20px 20px 15px;
+    font-weight: bold;
+    font-size: 15px;
+}
+p{
+    color: #b92b27;
+  font-weight: 500;
+  font-size: larger;
+}
+p1{
+    color:blue;
+    font-size: 17px;
+    display:inline;
+}

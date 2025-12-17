@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Edit your post</h2>
+    <p>Post id:<%=post.id%></p>
+    <p>Post username<%=post.username%></p>
+    <!-- we will redirect it to post page -->
+     <!-- html form cannot send patch,put,delete so we will use package called method ovveride this method will replace patch,put,delete by get or post -->
+    <form method="post" action="/posts/<%=post.id%>?_method=PATCH">
+        <textarea rows="10" columns="35" name="content"><%=post.content%></textarea>
+        <button>Submit</button>
+        
+    </form>
+</body>
+</html>
